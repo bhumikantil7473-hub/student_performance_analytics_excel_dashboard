@@ -1,5 +1,5 @@
 # Student Performance Analytics Excel Dashboard
-![Student Performance Analytics Excel Dashboard](Screenshot%2026-08-13%192512.png)
+![Student Performance Analytics Excel Dashboard](Screenshot 2026-08-13 192512.png)
 
 
 An interactive Excel dashboard that analyzes student academic performance, attendance, study habits, and other key factors through visual and interactive analysis.
